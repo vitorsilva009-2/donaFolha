@@ -1,4 +1,4 @@
-# Aplicação prática PWA - Vitor Hugo da Silva
+# Aplicação prática PWA - Vitor Hugo da Silva e César Augusto
 
 ### **Nome:**
 
@@ -72,8 +72,10 @@ Ao utilizar no **computador** três cards por linha, com inforações de tempo d
 
 #0b2b18 - Deep Moss
 
+## Páginas
 
+### Home Page (Apresentação do App - V1)
 
+![Home Page.png](C:\Users\v0906\OneDrive\Desktop\Home%20Page.png)
 
-
-
+ 
