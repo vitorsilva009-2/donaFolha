@@ -1,0 +1,8 @@
+{
+    "name": "Dona Folha - Cuidado de Plantas", 
+    "short_name": "Dona Folha", 
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#FCF5E5",
+    "theme_color": "#0b2b18"
+}
