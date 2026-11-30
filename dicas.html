@@ -1,12 +1,53 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="manifest" href="./manifest.webmanifest">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dona Folha - Dicas de Cultivo</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
+  <header class="topo">
+    <h1>🌱 Dona Folha</h1>
+    <span id="status">Online</span>
+  </header>
+
+  <nav class="menu-navegacao">
+    <a href="./index.html">Plantas</a>
+    <a href="./cadastro.html">+ Nova Planta</a>
+    <a href="./calendario.html">Calendário</a>
+    <a href="./dicas.html" class="active">Dicas</a>
+    <a href="./config.html">Configurações</a>
+  </nav>
+
+  <main id="conteudo" class="container">
+    <h2>Guia Botânico de Cuidados</h2>
     
+    <article class="card-dica">
+      <h3>🌵 Suculentas e Cactos</h3>
+      <p><strong>Luz:</strong> Luz solar direta por 4 a 6 horas por dia.</p>
+      <p><strong>Rega:</strong> Apenas quando o solo estiver 100% seco. Reduza no inverno.</p>
+    </article>
+
+    <article class="card-dica">
+      <h3>🌿 Ervas e Temperos</h3>
+      <p><strong>Luz:</strong> Mínimo de 5 horas de sol direto diário em janelas ou varandas.</p>
+      <p><strong>Rega:</strong> Solo levemente úmido, garantindo boa drenagem no vaso.</p>
+    </article>
+
+    <article class="card-dica">
+      <h3>🪴 Samambaias e Folhagens</h3>
+      <p><strong>Luz:</strong> Sombra ou luz indireta. Evite sol direto que queima as folhas.</p>
+      <p><strong>Rega:</strong> Mantenha a terra úmida e borrifa água nas folhas com frequência.</p>
+    </article>
+  </main>
+
+  <footer>
+    <p>Dona Folha PWA &copy; 2026</p>
+  </footer>
+
+  <script src="./db.js"></script>
+  <script src="./app.js"></script>
 </body>
 </html>

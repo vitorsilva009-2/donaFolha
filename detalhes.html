@@ -1,12 +1,39 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="manifest" href="./manifest.webmanifest">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dona Folha - Detalhes da Planta</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    
+  <header class="topo">
+    <h1>🌱 Dona Folha</h1>
+    <span id="status">Online</span>
+  </header>
+
+  <nav class="menu-navegacao">
+    <a href="./index.html">← Minhas Plantas</a>
+    <a href="./cadastro.html">+ Nova Planta</a>
+    <a href="./calendario.html">Calendário</a>
+    <a href="./dicas.html">Dicas</a>
+    <a href="./config.html">Configurações</a>
+  </nav>
+
+  <main id="conteudo" class="container">
+    <h2>Detalhes da Planta</h2>
+
+    <div id="detalhes-planta">
+      <p>Carregando informações da planta...</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>Dona Folha PWA &copy; 2026</p>
+  </footer>
+
+  <script src="./db.js"></script>
+  <script src="./app.js"></script>
 </body>
 </html>
